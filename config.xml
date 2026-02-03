@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns:tizen="http://tizen.org/ns/widgets" xmlns="http://www.w3.org/ns/widgets" id="http://yourdomain/YoutubeTest" version="1.0.0" viewmodes="maximized">
+    <tizen:application id="A9kumYOnt3.YoutubeTest" package="A9kumYOnt3" required_version="2.3"/>
+    <content src="index.html"/>
+    
+    <access origin="*" subdomains="true"></access>
+
+    <feature name="http://tizen.org/feature/screen.size.normal.1080.1920"/>
+    <icon src="icon.png"/>
+    <content src="https://vishnu-readwhere.github.io/ctv-youtube/" />
+	<access origin="https://vishnu-readwhere.github.io" subdomains="true"></access>
+    <tizen:metadata key="http://tizen.org/metadata/app_ui_type/base_screen_resolution" value="extensive"/>
+    <name>YoutubeTest</name>
+    <tizen:privilege name="http://developer.samsung.com/privilege/network.public"/>
+    <tizen:privilege name="http://tizen.org/privilege/internet"/>
+    <tizen:profile name="tv-samsung"/>
+    <tizen:setting screen-orientation="landscape" context-menu="enable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+</widget>
